@@ -153,7 +153,7 @@ AWSコンソールからEventBridgeスケジューラ を確認するとCDKで�
 
 そこで、ドリフトを放置せず自動で元に戻すスケジュールジョブをGitHub Actionsで作ってみました。
 
-```yaml:.github/workflow/revert-drift.yml
+```yaml:.github/workflows/revert-drift.yml
 name: Revert Drift Job
 
 on:
